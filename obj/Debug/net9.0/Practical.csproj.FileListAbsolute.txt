@@ -1,0 +1,14 @@
+C:\Users\Acer\Desktop\November5\Academics\ApplicationDevelopment\Week2\Practical\bin\Debug\net9.0\Practical.exe
+C:\Users\Acer\Desktop\November5\Academics\ApplicationDevelopment\Week2\Practical\bin\Debug\net9.0\Practical.deps.json
+C:\Users\Acer\Desktop\November5\Academics\ApplicationDevelopment\Week2\Practical\bin\Debug\net9.0\Practical.runtimeconfig.json
+C:\Users\Acer\Desktop\November5\Academics\ApplicationDevelopment\Week2\Practical\bin\Debug\net9.0\Practical.dll
+C:\Users\Acer\Desktop\November5\Academics\ApplicationDevelopment\Week2\Practical\bin\Debug\net9.0\Practical.pdb
+C:\Users\Acer\Desktop\November5\Academics\ApplicationDevelopment\Week2\Practical\obj\Debug\net9.0\Practical.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Acer\Desktop\November5\Academics\ApplicationDevelopment\Week2\Practical\obj\Debug\net9.0\Practical.AssemblyInfoInputs.cache
+C:\Users\Acer\Desktop\November5\Academics\ApplicationDevelopment\Week2\Practical\obj\Debug\net9.0\Practical.AssemblyInfo.cs
+C:\Users\Acer\Desktop\November5\Academics\ApplicationDevelopment\Week2\Practical\obj\Debug\net9.0\Practical.csproj.CoreCompileInputs.cache
+C:\Users\Acer\Desktop\November5\Academics\ApplicationDevelopment\Week2\Practical\obj\Debug\net9.0\Practical.dll
+C:\Users\Acer\Desktop\November5\Academics\ApplicationDevelopment\Week2\Practical\obj\Debug\net9.0\refint\Practical.dll
+C:\Users\Acer\Desktop\November5\Academics\ApplicationDevelopment\Week2\Practical\obj\Debug\net9.0\Practical.pdb
+C:\Users\Acer\Desktop\November5\Academics\ApplicationDevelopment\Week2\Practical\obj\Debug\net9.0\Practical.genruntimeconfig.cache
+C:\Users\Acer\Desktop\November5\Academics\ApplicationDevelopment\Week2\Practical\obj\Debug\net9.0\ref\Practical.dll
